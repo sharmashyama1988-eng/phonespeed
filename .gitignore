@@ -1,0 +1,23 @@
+# Backups, personal device snapshots & generated reports
+backups/
+*.html
+
+# Portable Android platform-tools (downloaded by setup.bat)
+platform-tools/
+*.zip
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Logs, secrets & OS junk
+*.log
+.env
+.env.*
+Thumbs.db
+Desktop.ini
+.DS_Store
